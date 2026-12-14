@@ -1,5 +1,11 @@
 # Stormkeep changelog
 
+## 2.9.0 (December 2026)
+- Built-in updates: open **About** to see your version and the newest one, then click **Update now**. A green dot on the cog and About buttons means an update is waiting.
+- Pick any published version from **All versions** to reinstall it or go back to it. Your settings are kept.
+- Checks for updates automatically twice a day (can be turned off), with an option to include test versions.
+- Each download is checked against its fingerprint on GitHub before it runs.
+
 ## 2.8.0 (December 2026)
 - First public release of Stormkeep (formerly Storm Sentinel).
 - Past-hour radar loop with an estimated next-hour storm forecast and a heads-up when a storm may reach your area.
