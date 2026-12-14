@@ -3,7 +3,7 @@
 <p align="center"><b>Live tornado, storm and hurricane warnings for your home, with sirens, voice, radar and phone alerts.</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 | 11">
-  <img src="https://img.shields.io/badge/version-2.9.0-8A2BE2" alt="version 2.9.0">
+  <img src="https://img.shields.io/badge/version-2.9.2-8A2BE2" alt="version 2.9.2">
   <img src="https://img.shields.io/badge/License-All%20rights%20reserved-yellow.svg" alt="License: All rights reserved">
 </p>
 
@@ -47,7 +47,7 @@ Needs Windows 10 or 11 (64-bit). Nothing else to install.
 
 It is now in the Start menu and on the desktop, starts with Windows, and watches from the tray (bottom-right, near the clock).
 
-- **Update:** open **About** in Stormkeep and click **Update now**, or download and run the newer *Stormkeep Setup.exe*. Your settings are kept. (Versions before 2.9.0 need the download once.)
+- **Update:** click **Update now** on the green banner, or open the **Updates** tab in Stormkeep's menu, or download and run the newer *Stormkeep Setup.exe*. Your settings are kept. (Versions before 2.9.0 need the download once.)
 - **Uninstall:** Windows **Settings → Apps → Installed apps → Stormkeep → Uninstall**.
 
 ## Optional connections

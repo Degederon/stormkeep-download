@@ -1,5 +1,10 @@
 # Stormkeep changelog
 
+## 2.9.2 (December 2026)
+- Updates have their own **Updates** tab in the menu, and a green banner at the top of the menu when a new version is ready.
+- The quick-bar data button is now called **Refresh**, so it isn't confused with app updates.
+- The version list button always matches the version selected.
+
 ## 2.9.0 (December 2026)
 - Built-in updates: open **About** to see your version and the newest one, then click **Update now**. A green dot on the cog and About buttons means an update is waiting.
 - Pick any published version from **All versions** to reinstall it or go back to it. Your settings are kept.
