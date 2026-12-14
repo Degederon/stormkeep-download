@@ -1,0 +1,11 @@
+# Stormkeep changelog
+
+## 2.8.0 (December 2026)
+- First public release of Stormkeep (formerly Storm Sentinel).
+- Past-hour radar loop with an estimated next-hour storm forecast and a heads-up when a storm may reach your area.
+- One-click switch between the radar loop and the latest radar picture: click the time at the top of the map, or press **L**.
+- Look up any address, city or ZIP to see alerts there, nearby warnings and storms, and add it to your places: magnifying glass button, or press **F**.
+- Address suggestions as you type in the Home and Places tabs.
+- Smoother radar animation; the time display stays steady while the loop plays.
+- About screen with version and safety notice.
+- Safer installer that keeps your previous version if an update cannot finish.
