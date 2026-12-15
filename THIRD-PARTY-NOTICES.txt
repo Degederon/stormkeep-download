@@ -57,8 +57,9 @@ Each is the property of its owners and is used under the license shown.
 
 7. Data services (used over the internet, not included)
    National Weather Service / NOAA (public domain); Iowa Environmental Mesonet, Iowa State
-   University; National Hurricane Center; Esri base map and address lookup (Esri, HERE,
-   Garmin, (c) OpenStreetMap contributors).
+   University; National Hurricane Center; U.S. Geological Survey, The National Map (base
+   maps, public domain); U.S. Census Bureau, TIGERweb and Census Geocoder (place names and
+   address lookup, public domain).
 
 
 ================================================================================

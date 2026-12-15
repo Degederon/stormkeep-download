@@ -1,5 +1,13 @@
 # Stormkeep changelog
 
+## 3.0.4 (December 2026)
+- Maps and address lookups now use only free U.S. government services: maps from the USGS (The National Map) and place names and addresses from the Census Bureau. Esri is no longer used.
+- New **Map style** setting (Display tab): Dark topographic (default), Dark terrain with town names, and Satellite with town names.
+- New **Map key** button (or press M) explaining every line, color and symbol on the map.
+- State lines and coastlines are shown only when zoomed out, where they line up with the map.
+- Address search: type a street address, a town ("Tampa, FL") or a ZIP code. Towns near you are suggested first.
+- A home set with "Use my location" now shows the nearest town instead of a street address.
+
 ## 3.0.0 (December 2026)
 - New welcome screen: what Stormkeep does, the safety notice, setting your home and a test of the alarm.
 - Radar rotation heads-ups are calmer: only for rotation that is close, heading your way or a possible tornado, at most once every 15 minutes per place, with nearby areas combined into one message. Still storms are called "nearly stationary".
