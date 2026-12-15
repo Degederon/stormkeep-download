@@ -1,5 +1,9 @@
 # Stormkeep changelog
 
+## 2.9.3 (December 2026)
+- Announcements are checked word by word: if the voice stops before the end of a sentence, Stormkeep says that sentence again so official warnings are heard in full.
+- The debug log now records the last word spoken in every sentence, plus every alarm sound and volume change, to make any problem easy to trace.
+
 ## 2.9.2 (December 2026)
 - Updates have their own **Updates** tab in the menu, and a green banner at the top of the menu when a new version is ready.
 - The quick-bar data button is now called **Refresh**, so it isn't confused with app updates.

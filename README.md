@@ -3,7 +3,7 @@
 <p align="center"><b>Live tornado, storm and hurricane warnings for your home, with sirens, voice, radar and phone alerts.</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 | 11">
-  <img src="https://img.shields.io/badge/version-2.9.2-8A2BE2" alt="version 2.9.2">
+  <img src="https://img.shields.io/badge/version-2.9.3-8A2BE2" alt="version 2.9.3">
   <img src="https://img.shields.io/badge/License-All%20rights%20reserved-yellow.svg" alt="License: All rights reserved">
 </p>
 
